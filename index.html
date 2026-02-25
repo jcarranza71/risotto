@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>El Arte del Risotto: Guía Maestra, Recetas y Secretos de Cocina Italiana</title>
+   
+    <meta name="description" content="Domina el auténtico risotto italiano. Aprende técnicas profesionales, tipos de arroz (Carnaroli, Arborio) y recetas clásicas paso a paso con los mejores maestros de cocina.">
+    
+    <meta name="keywords" content="risotto, cocina italiana, arroz piamonte, tecnica risotto, recetas risotto, arroz carnaroli, gastronomía italiana">
+	
+    <meta name="author" content="Jesús Enrique Carranza González">
+	
+	<!-- Favicon Temático -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥘</text></svg>">
+	
+	<!-- Social Media Meta Tags (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.jcarranza71.com/risotto.html">
+    <meta property="og:title" content="El Arte del Risotto: Guía Maestra y Recetas">
+    <meta property="og:description" content="Domina el auténtico risotto italiano con técnicas de maestros y recetas paso a paso.">
+    <meta property="og:image" content="assets/img/risotto-rrss.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="El Arte del Risotto: Guía Maestra y Recetas">
+    <meta name="twitter:description" content="Aprende los secretos del risotto perfecto en esta guía interactiva.">
+    <meta name="twitter:image" content="assets/img/risotto-rrss.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+        :root {
+            --color-cream: #FDFBF7;
+            --color-saffron: #FFB300;
+            --color-rice: #F5F5F0;
+            --color-dark: #2D2A26;
+            --color-sage: #8A9A5B;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--color-cream);
+            color: var(--color-dark);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Offset para navegación fija */
+        section {
+            scroll-margin-top: 5rem;
+        }
+
+        /* Contenedor unificado */
+        .app-container {
+            width: 100%;
+            max-width: 72rem; /* 6xl */
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .app-container {
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .app-container {
+                padding-left: 2rem;
+                padding-right: 2rem;
+            }
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin: 0;
+            height: 300px;
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+                margin: 0 auto;
+            }
+        }
+
+        /* Efecto Parallax */
+        .parallax-bg {
+            will-change: transform;
+            transform: translateY(0);
+        }
+
+        /* Menu Sidebar Animation */
+        #side-menu {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateX(100%);
+        }
+        #side-menu.open {
+            transform: translateX(0);
+        }
+
+        /* Estilos de menú */
+        .menu-link {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .menu-link:hover {
+            background-color: var(--color-rice);
+            color: #854d0e;
+            border-left: 4px solid var(--color-saffron);
+            padding-left: 1.5rem;
+        }
+
+        .step-card {
+            transition: all 0.3s ease;
+        }
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Botones Maestros */
+        .master-btn {
+            background: linear-gradient(135deg, #FFB300 0%, #E67E22 100%);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .master-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px -5px rgba(230, 126, 34, 0.5);
+        }
+
+        /* Enlaces Footer */
+        .footer-link {
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        .footer-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: var(--color-saffron);
+            transition: width 0.3s ease;
+        }
+        .footer-link:hover {
+            color: white;
+        }
+        .footer-link:hover:after {
+            width: 100%;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4d4d4;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+
+        /* Estilos para la tabla visual de historia */
+        .history-table thead th {
+            background-color: #f8f5f0;
+            border-bottom: 2px solid var(--color-saffron);
+            color: var(--color-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .history-table tbody tr {
+            transition: background-color 0.2s ease;
+        }
+        .history-table tbody tr:hover {
+            background-color: #fffdf9;
+        }
+        .period-cell {
+            color: var(--color-saffron);
+            font-weight: 700;
+            white-space: nowrap;
+            border-right: 1px solid #eee;
+        }
+
+        /* Estilo Letra Capital */
+        .drop-cap::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: var(--color-saffron);
+            float: left;
+            line-height: 1;
+            margin-right: 0.5rem;
+            margin-top: 0.1rem;
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "El Arte del Risotto: Guía Maestra y Recetas",
+          "description": "Domina el auténtico risotto italiano. Aprende técnicas profesionales, tipos de arroz (Carnaroli, Arborio) y recetas clásicas paso a paso con los mejores maestros de cocina.",
+          "author": {
+            "@type": "Person",
+            "name": "Jesús Enrique Carranza González",
+            "url": "https://www.jcarranza71.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "RisottoMaster"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.jcarranza71.com/risotto.html"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cuál es el mejor arroz para preparar un risotto profesional?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El arroz Carnaroli es considerado el estándar de oro por los chefs debido a su alto contenido de amilosa, lo que le permite mantener su estructura firme mientras libera la cremosidad necesaria. El Arborio es la alternativa popular más común."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Por qué no se debe lavar el arroz antes de cocinarlo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nunca se debe lavar el arroz para risotto porque eliminarías el almidón superficial. Este almidón es fundamental para crear la emulsión cremosa natural (mantecatura) que caracteriza al plato."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué significa que el risotto debe quedar 'all'onda'?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El término 'all'onda' se refiere a la consistencia final del risotto: debe ser lo suficientemente fluido como para que, al mover el plato o la sartén, el arroz forme una onda suave, sin estar ni demasiado seco ni caldoso."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuál es el secreto de una buena mantecatura?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El secreto es realizarla siempre fuera del fuego y utilizar mantequilla muy fría y queso Parmesano. El choque térmico entre el arroz caliente y la grasa helada crea una emulsión más estable, brillante y sedosa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto tiempo dura exactamente la cocción del arroz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Un auténtico risotto suele tardar entre 18 y 22 minutos de cocción desde que se empieza a añadir el caldo. Es vital probar el grano a partir de los 15 minutos para asegurar que quede al dente."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>    
+</head>
+
+<body class="antialiased">
+
+    <!-- Sidebar Menu Overlay -->
+    <div id="menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden transition-opacity duration-300 opacity-0"></div>
+    
+    <div id="side-menu" class="fixed top-0 right-0 h-full w-80 bg-white z-[70] shadow-2xl p-8 flex flex-col space-y-6 border-l border-stone-100">
+        <div class="flex justify-between items-center mb-4 text-left">
+            <span class="serif font-bold text-xl text-stone-800">Menú</span>
+            <button onclick="toggleMenu()" class="text-3xl text-stone-400 hover:text-stone-800 transition-colors focus:outline-none">×</button>
+        </div>
+        <nav class="flex flex-col space-y-2 text-lg text-left">
+            <a href="#historia" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">Historia y Origen</a>
+            <a href="#ciencia" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">La Ciencia (El Laboratorio)</a>
+            <a href="#tecnica" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">Técnica: Pasos Sagrados</a>
+            <a href="#recetas" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">Recetario Esencial</a>
+            
+            <!-- NUEVA OPCIÓN DEL MENÚ -->
+            <a href="#pasion" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">El Origen de mi Pasión</a>
+            
+			<a href="#destinos" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">La Ruta del Risotto</a>
+			
+			<a href="#mireceta" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">Mi Receta de Autor</a>
+			
+            <a href="#maestros" onclick="toggleMenu()" class="menu-link block px-4 py-3 rounded-r-xl font-medium">Aprende de los Maestros</a>
+            
+            <!-- Email de contacto -->
+            <a href="mailto:jcarranza1971@gmail.com" class="menu-link block px-4 py-3 rounded-r-xl text-sm mt-6 border-t border-stone-50 pt-6 italic">
+                <span class="block text-xs uppercase tracking-widest text-stone-400 not-italic mb-1">Contacto</span>
+                jcarranza1971@gmail.com
+            </a>
+        </nav>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-stone-100 h-16">
+        <div class="app-container h-full">
+            <div class="flex justify-between items-center h-full">
+                <div class="flex items-center text-left">
+                    <span class="text-2xl mr-2">🥘</span>
+                    <span class="font-bold text-xl tracking-tight serif text-stone-800">El Arte del Risotto</span>
+                </div>
+                
+                <div class="flex items-center">
+                    <button onclick="toggleMenu()" class="p-2 text-stone-600 hover:text-yellow-600 transition-colors text-2xl focus:outline-none" title="Abrir Menú">
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax and Local Image -->
+    <header id="hero" class="relative h-[60vh] min-h-[400px] bg-stone-900 text-white overflow-hidden flex items-center">
+        <!-- Imagen más intensa y viva -->
+        <div id="parallax-bg" class="parallax-bg absolute inset-0 opacity-80 bg-[url('assets/img/risotto-ai-funghi.png')] bg-cover bg-center scale-110"></div>
+        <!-- Fina capa oscura superpuesta para garantizar la legibilidad perfecta del texto -->
+        <div class="absolute inset-0 bg-stone-900/40 z-0"></div>
+        
+        <div class="app-container relative z-10 text-left md:text-center">
+            <h1 class="text-4xl md:text-7xl font-bold mb-6 serif text-yellow-50 drop-shadow-lg leading-tight">El Arte del Risotto</h1>
+            <p class="text-lg md:text-2xl text-stone-100 mb-8 font-light max-w-2xl md:mx-auto drop-shadow-md">
+                Paciencia, química y tradición. El secreto italiano para la cremosidad perfecta en tu mesa.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="py-12 space-y-24 text-left">
+
+        <!-- Section 1: History -->
+        <section id="historia" class="app-container space-y-12 text-left">
+            <div class="max-w-4xl mx-auto space-y-10 text-left">
+                <div class="space-y-6">
+                    <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">Análisis Integral</span>
+                    <h2 class="text-4xl md:text-6xl font-bold text-stone-800 serif leading-tight">Evolución Histórica, Técnica y Fenomenología Gastronómica</h2>
+                    <p class="text-stone-700 leading-relaxed text-xl md:text-xl font-medium">
+                        El risotto no constituye meramente una categoría dentro del recetario transalpino, sino que representa una de las cumbres de la técnica culinaria occidental. 
+					</p>
+					<p class="text-stone-700 leading-relaxed text-xl md:text-xl font-medium">A diferencia de otras preparaciones de arroz a nivel global, el risotto se define por un proceso reológico específico: la transformación de un grano rico en almidón en una emulsión cremosa mediante la agitación mecánica y la incorporación gradual de líquidos.
+                    </p>
+                </div>
+
+                <div class="space-y-8">
+                    <h3 class="text-3xl md:text-4xl font-bold text-stone-800 serif">Génesis y Evolución Histórica: Del Arroz como Especia al Risotto como Identidad</h3>
+                    <p class="text-stone-600 leading-relaxed text-xl md:text-xl">
+                        La historia del arroz en Italia es un relato de adaptación climática y resiliencia económica. Aunque el <em>Oryza sativa</em> tiene orígenes asiáticos, su introducción en la península itálica no fue un evento lineal. 
+					</p>
+					<p class="text-stone-600 leading-relaxed text-xl md:text-xl">El ingrediente fundamental del risotto fue introducido inicialmente en el sur de Italia por los árabes y, posteriormente, consolidado por los aragoneses durante su dominio en Nápoles a finales del siglo XIV.<sup>1</sup> </p>
+					<p class="text-stone-600 leading-relaxed text-xl md:text-xl">En sus primeras etapas, el arroz no se consideraba un alimento básico, sino una especia exótica o un ingrediente para postres y medicinas.
+                    </p>
+                    <p class="text-stone-600 leading-relaxed text-xl md:text-xl">
+                        La migración del cultivo hacia el norte fue impulsada por la necesidad. </p>
+					<p class="text-stone-600 leading-relaxed text-xl md:text-xl">A finales del siglo XV, las hambrunas obligaron a las regiones de Lombardía y Piamonte a buscar cultivos de alto rendimiento que aprovecharan las abundantes aguas del Valle del Po.<sup>4</sup> </p>
+					<p class="text-stone-600 leading-relaxed text-xl md:text-xl">Un documento fundamental es la correspondencia de Galeazzo Maria Sforza en 1475, donde promocionaba el arroz ante el duque de Ferrara, sentando las bases para la transformación de Lombardía en el epicentro arrocero de Europa.
+                    </p>
+                    <p class="text-stone-600 leading-relaxed text-xl md:text-xl">
+                        La consolidación del risotto como técnica moderna ocurrió en el siglo XIX. En 1809, la receta de Luraschi introdujo elementos definitivos: la cebolla, el azafrán y el concepto de salteado previo a la adición del caldo.<sup>6</sup> </p>
+					<p class="text-stone-600 leading-relaxed text-xl md:text-xl">Este cambio marcó la transición de un arroz hervido a un plato donde el grano es el protagonista de su propia salsa. </p>
+					<p class="text-stone-600 leading-relaxed text-xl md:text-xl">La cultura del arroz penetró tanto en la identidad italiana que en 1949 la película <em>Riso Amaro</em>, ambientada en los arrozales de Vercelli, retrató la dura realidad de las mondine, vinculando el plato a la lucha social de la posguerra.
+                    </p>
+                </div>
+
+                <!-- Cronología con CARDS y Borde Lateral Amarillo (Saffron) -->
+                <div class="space-y-8 text-left pt-10">
+                    <h3 class="text-3xl md:text-4xl font-bold text-stone-800 serif text-left border-b-2 border-stone-100 pb-4">Hitos en la Cronología del Risotto</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Card 1 -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">Finales S. XIV</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">Introducción en Nápoles</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Inicio del consumo local, limitado al sur de la península tras la llegada de los aragoneses.</p>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">1475</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">Cartas de Sforza</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Promoción política que impulsa la expansión del cultivo intensivo en las llanuras del norte.</p>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">1574</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">La Boda del Vidriero</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Origen legendario del uso del azafrán en el arroz para imitar el oro en un banquete nupcial.</p>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">S. XVI</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">Riso alla Lombarda</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Receta precursora dulce/salado: arroz hervido con azúcar, canela y queso servido en capas.</p>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">1809</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">Publicación de Luraschi</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Definición de la técnica moderna: sofrito de cebolla, azafrán y cocción con caldo.</p>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">1931</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">Cocina Futurista</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Movimiento cultural que intentó prohibir la pasta en favor del arroz por considerarlo más "dinámico".</p>
+                        </div>
+
+                        <!-- Card 7 (Destacada) -->
+                        <div class="bg-white p-6 rounded-2xl border border-stone-200 border-l-8 border-yellow-400 shadow-sm hover:shadow-md transition-all group lg:col-span-3">
+                            <span class="text-yellow-600 font-bold uppercase tracking-widest text-sm block mb-2">1945</span>
+                            <h4 class="font-bold text-xl text-stone-800 serif mb-3 group-hover:text-yellow-600 transition">Era del Carnaroli</h4>
+                            <p class="text-stone-600 text-sm leading-relaxed">Estandarización de la alta calidad arrocera tras la Segunda Guerra Mundial, consolidando las variedades premium como Carnaroli y Arborio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Laboratory -->
+        <section id="ciencia" class="app-container text-left">
+            <div class="bg-white rounded-3xl shadow-xl p-6 md:p-12 border border-stone-100 text-left">
+                <div class="text-left md:text-center mb-10 text-left">
+                    <span class="text-green-600 font-bold uppercase tracking-wider text-sm">El Laboratorio</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 serif text-stone-800">La Química del Almidón</h2>
+                    <p class="text-stone-600 max-w-2xl mx-auto text-lg leading-relaxed">
+                        La magia reside en la <strong>amilopectina</strong>. Compara cómo se comportan las variedades principales bajo el calor y la fricción mecánica.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-left">
+                    <div class="chart-container text-left">
+                        <canvas id="riceRadarChart"></canvas>
+                    </div>
+                    <div class="space-y-4 text-left">
+                        <div class="p-5 rounded-2xl bg-stone-50 hover:bg-yellow-50 transition cursor-pointer group border border-transparent hover:border-yellow-200" onclick="highlightRice('Carnaroli')">
+                            <div class="flex justify-between items-center text-left">
+                                <h3 class="font-bold text-lg md:text-xl group-hover:text-yellow-700 transition">Carnaroli</h3>
+                                <span class="text-[10px] bg-yellow-200 text-yellow-800 px-2 py-1 rounded font-bold uppercase tracking-widest">El Rey</span>
+                            </div>
+                            <p class="text-sm text-stone-600 mt-2 text-left">Grano largo y resistente. El favorito de los chefs por su equilibrio perfecto entre textura y liberación de almidón.</p>
+                        </div>
+                        
+                        <div class="p-5 rounded-2xl bg-stone-50 hover:bg-yellow-50 transition cursor-pointer group border border-transparent hover:border-yellow-200" onclick="highlightRice('Arborio')">
+                            <div class="flex justify-between items-center text-left">
+                                <h3 class="font-bold text-lg md:text-xl group-hover:text-yellow-700 transition">Arborio</h3>
+                                <span class="text-[10px] bg-stone-200 text-stone-600 px-2 py-1 rounded font-bold uppercase tracking-widest">Popular</span>
+                            </div>
+                            <p class="text-sm text-stone-600 mt-2 text-left">Libera almidón rápidamente. Ideal para quienes buscan una textura ultra cremosa y envolvente.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-stone-50 hover:bg-yellow-50 transition cursor-pointer group border border-transparent hover:border-yellow-200" onclick="highlightRice('Vialone')">
+                            <div class="flex justify-between items-center text-left">
+                                <h3 class="font-bold text-lg md:text-xl group-hover:text-yellow-700 transition">Vialone Nano</h3>
+                                <span class="text-[10px] bg-stone-200 text-stone-600 px-2 py-1 rounded font-bold uppercase tracking-widest">Véneto</span>
+                            </div>
+                            <p class="text-sm text-stone-600 mt-2 text-left">Típico de la zona de Verona. Grano pequeño que absorbe los sabores intensos de manera excepcional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Technique -->
+        <section id="tecnica" class="app-container space-y-12 text-left">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end space-y-4 md:space-y-0 text-left">
+                <div class="text-left">
+                    <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">Método Maestro</span>
+                    <h2 class="text-3xl md:text-4xl font-bold serif text-stone-800">Los 5 Pasos Sagrados</h2>
+                    <p class="text-stone-500 mt-2 text-left">La secuencia técnica que define la verdadera excelencia italiana.</p>
+                </div>
+                <div class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest text-left">
+                    ⏱️ Proceso: 18 - 22 min
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-3 sm:gap-4 text-left" id="technique-container">
+                <!-- Poblado dinámicamente -->
+            </div>
+
+            <div id="technique-detail" class="bg-stone-800 text-white p-6 md:p-10 rounded-3xl shadow-2xl transition-all duration-300 opacity-100 text-left">
+                <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-10 items-center text-left">
+                    <div class="flex flex-col justify-center items-start md:items-center md:border-r md:border-stone-700 md:pr-10 text-left">
+                        <span class="text-6xl mb-4 text-left" id="detail-icon">🧅</span>
+                        <h3 class="text-2xl md:text-3xl font-bold text-yellow-400 serif text-left" id="detail-title">Soffritto</h3>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-lg md:text-xl leading-relaxed mb-6 text-left" id="detail-desc">
+                            Base aromática de cebolla pochada en grasa para cimentar el sabor profundo del plato.
+                        </p>
+                        <div class="bg-stone-700/50 p-5 rounded-2xl border border-stone-600 text-left">
+                            <h4 class="text-[10px] uppercase tracking-widest text-yellow-500 font-bold mb-2">Ciencia del Sabor</h4>
+                            <p class="text-xs text-stone-300 italic text-left" id="detail-science">
+                                Los lípidos capturan los aceites esenciales de los aromáticos, distribuyendo el sabor uniformemente.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Stats -->
+        <section class="app-container grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+            <div class="md:col-span-1 bg-white p-6 md:p-8 rounded-3xl border border-stone-100 shadow-sm flex flex-col justify-between text-left">
+                <div class="text-left">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 serif text-stone-800 text-left">Protocolo de Éxito</h3>
+                    <ul class="space-y-4 text-left">
+                        <li class="flex items-start text-left">
+                            <span class="text-red-500 mr-3 text-lg">✕</span>
+                            <span class="text-stone-600 text-sm md:text-base leading-snug font-medium text-left">Nunca laves el arroz: se pierde el almidón clave.</span>
+                        </li>
+                        <li class="flex items-start text-left">
+                            <span class="text-green-500 mr-3 text-lg text-left">✓</span>
+                            <span class="text-stone-600 text-sm md:text-base leading-snug font-medium text-left">Usa caldo siempre hirviendo para no detener la cocción.</span>
+                        </li>
+                        <li class="flex items-start text-left">
+                            <span class="text-green-500 mr-3 text-lg text-left">✓</span>
+                            <span class="text-stone-600 text-sm md:text-base leading-snug font-medium text-left">Mantecatura rítmica fuera del fuego para emulsionar.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-6 border-t border-stone-100 text-left">
+                    <p class="text-[10px] text-stone-400 text-left italic">Basado en el consenso de la Academia Italiana de Cocina.</p>
+                </div>
+            </div>
+            <div class="md:col-span-2 bg-white p-6 md:p-8 rounded-3xl border border-stone-100 shadow-sm text-left">
+                <h3 class="text-xl md:text-2xl font-bold mb-6 serif text-left md:text-center text-stone-800 text-left">Ingredientes por Popularidad</h3>
+                <div class="chart-container h-[250px] md:h-[300px] text-left">
+                    <canvas id="ingredientsChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Recipe Explorer -->
+        <section id="recetas" class="app-container space-y-12 text-left">
+            <div class="text-left md:text-center text-left">
+                <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">Exploración</span>
+                <h2 class="text-3xl md:text-5xl font-bold serif mt-2 leading-tight text-stone-800 md:text-center">Recetario del Maestro</h2>
+            </div>
+
+            <div class="flex flex-wrap justify-start md:justify-center gap-2 md:gap-3 text-left">
+                <button onclick="filterRecipes('all')" class="filter-btn active-filter px-4 md:px-6 py-2 rounded-full border border-stone-200 bg-stone-800 text-white text-xs md:text-base font-bold transition-all shadow-md">Todos</button>
+                <button onclick="filterRecipes('classic')" class="filter-btn px-4 md:px-6 py-2 rounded-full border border-stone-200 bg-white text-stone-600 text-xs md:text-base hover:border-yellow-400 transition-all">Clásicos</button>
+                <button onclick="filterRecipes('modern')" class="filter-btn px-4 md:px-6 py-2 rounded-full border border-stone-200 bg-white text-stone-600 text-xs md:text-base hover:border-yellow-400 transition-all">Modernos</button>
+                <button onclick="filterRecipes('veg')" class="filter-btn px-4 md:px-6 py-2 rounded-full border border-stone-200 bg-white text-stone-600 text-xs md:text-base hover:border-yellow-400 transition-all">Vegetariano</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 text-left" id="recipe-grid">
+                <!-- Poblado dinámicamente -->
+            </div>
+        </section>
+		
+		
+		
+		
+
+        <!-- NUEVA SECCIÓN: El Origen de mi Pasión -->
+        <section id="pasion" class="app-container space-y-12 text-left pt-12 border-t border-stone-200">
+            <div class="text-left md:text-center">
+                <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">El Viaje Personal</span>
+                <h2 class="text-4xl md:text-6xl font-bold serif mt-2 leading-tight text-stone-800">Del Fotograma al Plato</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+                <!-- Texto Narrativo -->
+                <div class="space-y-6 text-stone-700 text-lg md:text-xl leading-relaxed">
+                    <p class="drop-cap">
+                        Todo comenzó en la penumbra de una sala, frente a una pantalla. El cine italiano me atrapó porque no se conforma con “explicar” Italia: te la arroja a los sentidos. Sientes el asfalto de los 60, la tensión social de los 70, la resistencia cotidiana de los 80 y el vibrante cambio de ritmo de los 90. Ahí nació una curiosidad visceral que jamás se apagó.
+                    </p>
+                    <p>
+                        Del fotograma salté al mapa, guiado por un magnetismo irresistible. Me enamoró la cultura, el idioma y, sobre todo, su sagrada cocina. Me llamaron ciudades que no necesitan presentación: Roma, Florencia, Pisa y Milán. He estado cuatro veces en Italia, y la luz de la Toscana siempre me termina ganando.
+                    </p>
+                    
+                    <div class="bg-stone-50 p-6 rounded-2xl border-l-4 border-yellow-400 my-8 shadow-inner">
+                        <p class="italic text-stone-600 text-lg md:text-xl">
+                            "En octubre de 2025, la historia cambió para siempre. Un viaje en familia: Roma, Florencia, acariciando Venecia y Bolonia. La verdadera magia fue ceder el timón: nuestro hijo de 17 años se convirtió en nuestra brújula."
+                        </p>
+                    </div>
+
+                    <p>
+                        Monumentos por la mañana, <em>trattorías</em> por la noche. Con la sabiduría instintiva de TikTok e Instagram, acertó en cada rincón. <em>Carbonara, risotto ai funghi, tiramisú, bistecca alla milanese, lasagna, cannelloni...</em> Todo encajó en una sinfonía perfecta.
+                    </p>
+                    <p>
+                        Ahí nació mi obsesión. Volví a casa con una idea fija latiendo en la cabeza: <strong>“Tengo que hacerlo bien”</strong>. Cambié mi forma de entender la pasta. Aprendí a hacer una carbonara sin nata, como manda la lógica divina. Me puse en serio con el tiramisú. Pero el punto de no retorno, la epifanía culinaria, fue el arroz.
+                    </p>
+                    <p>
+                        Con el risotto comprendí una verdad universal: si tú respetas el proceso, el plato te devuelve ese respeto convertido en arte. Caldo, paciencia, cuchara, atención. Escuchas el grano. Ajustas el fuego. No corres. <strong>Y cuando lo clavas, no solo comes: viajas.</strong>
+                    </p>
+                    <p>
+                        Y ahora pasa esto. Sirvo mi Risotto ai Funghi humeante y, de repente, mi familia se calla un segundo. Ese segundo de pausa reverencial lo dice todo: Italia sigue latiendo en casa, pero esta vez, la magia la cocino yo.
+                    </p>
+                </div>
+
+                <!-- Bloque Visual y Cine -->
+                <div class="space-y-8 sticky top-24">
+                    <!-- Collage de Imágenes -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="rounded-2xl shadow-lg h-48 md:h-64 w-full bg-stone-200 border border-stone-300 flex items-center justify-center p-4 text-center overflow-hidden relative group">
+                            <!-- Fallback color / background -->
+                            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110"></div>
+                            <div class="absolute inset-0 bg-stone-900/30"></div>
+                            <span class="relative z-10 text-white font-bold tracking-widest uppercase text-sm drop-shadow-md">ROMA</span>
+                        </div>
+                        <div class="rounded-2xl shadow-lg h-48 md:h-64 w-full bg-stone-300 border border-stone-300 flex items-center justify-center mt-8 p-4 text-center overflow-hidden relative group">
+                            <!-- Fallback color / background -->
+                            <div class="absolute inset-0 bg-[url('assets/img/risotto-rrss.png')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0"></div>
+                            <div class="absolute inset-0 bg-stone-900/20"></div>
+                            <span class="relative z-10 text-white font-bold tracking-widest uppercase text-sm drop-shadow-md">Risotto</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Cartelera Cine -->
+                    <div class="bg-stone-900 text-white p-8 rounded-3xl shadow-2xl mt-8 border border-stone-800 hover:border-yellow-600 transition-colors duration-500">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-3xl text-yellow-400"><i class="fas fa-film"></i></span>
+                            <h4 class="text-2xl md:text-3xl serif font-bold text-white">Cine de Obligado Visionado</h4>
+                        </div>
+                        <p class="text-stone-400 text-sm mb-8 leading-relaxed">Obras maestras para entender el alma italiana antes de sentarse a la mesa:</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-4 group">
+                                <span class="text-yellow-500 group-hover:scale-125 transition-transform"><i class="fas fa-ticket-alt"></i></span> 
+                                <div>
+                                    <span class="font-bold text-lg text-white group-hover:text-yellow-400 transition-colors">La Dolce Vita</span> 
+                                    <span class="text-stone-500 text-xs md:text-sm italic block md:inline md:ml-2">Fellini, 1960</span>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-4 group">
+                                <span class="text-yellow-500 group-hover:scale-125 transition-transform"><i class="fas fa-ticket-alt"></i></span> 
+                                <div>
+                                    <span class="font-bold text-lg text-white group-hover:text-yellow-400 transition-colors">Il Sorpasso</span> 
+                                    <span class="text-stone-500 text-xs md:text-sm italic block md:inline md:ml-2">Risi, 1962</span>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-4 group">
+                                <span class="text-yellow-500 group-hover:scale-125 transition-transform"><i class="fas fa-ticket-alt"></i></span> 
+                                <div>
+                                    <span class="font-bold text-lg text-white group-hover:text-yellow-400 transition-colors">La Notte</span> 
+                                    <span class="text-stone-500 text-xs md:text-sm italic block md:inline md:ml-2">Antonioni, 1961</span>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-4 group">
+                                <span class="text-yellow-500 group-hover:scale-125 transition-transform"><i class="fas fa-ticket-alt"></i></span> 
+                                <div>
+                                    <span class="font-bold text-lg text-white group-hover:text-yellow-400 transition-colors">Amarcord</span> 
+                                    <span class="text-stone-500 text-xs md:text-sm italic block md:inline md:ml-2">Fellini, 1973</span>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-4 group">
+                                <span class="text-yellow-500 group-hover:scale-125 transition-transform"><i class="fas fa-ticket-alt"></i></span> 
+                                <div>
+                                    <span class="font-bold text-lg text-white group-hover:text-yellow-400 transition-colors">Cinema Paradiso</span> 
+                                    <span class="text-stone-500 text-xs md:text-sm italic block md:inline md:ml-2">Tornatore, 1988</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+		
+		
+		
+		
+		
+        <!-- SECCIÓN 7: Destinos / Ruta Gastronómica -->
+        <section id="destinos" class="app-container space-y-12 pt-12 border-t border-stone-200">
+            <div class="md:text-center">
+                <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">Turismo Culinario</span>
+                <h2 class="text-4xl md:text-6xl font-bold serif mt-2 leading-tight text-stone-800">La Ruta del Risotto</h2>
+                <p class="text-stone-600 max-w-3xl mx-auto text-lg md:text-xl leading-relaxed mt-4">
+                    Si decides peregrinar a la cuna de la cocina italiana, estas tres paradas son obligatorias. Templos donde el tiempo se detiene y el paladar despierta para ofrecerte el risotto perfecto.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Milan -->
+                <div class="bg-white rounded-3xl shadow-md overflow-hidden border border-stone-100 group flex flex-col">
+                    <div class="h-48 md:h-56 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-[url('assets/img/trattoria-della-pesa-milan.jpg')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-yellow-500 uppercase tracking-widest block mb-2">Milán</span>
+                        <h3 class="font-bold text-2xl serif text-stone-800 mb-3">Antica Trattoria della Pesa</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6 flex-grow">
+                            En el corazón de Lombardía, el <em>Risotto alla Milanese</em> alcanza la perfección. Un color oro vibrante, el tuétano fundido y la majestuosidad de un plato que compite con la belleza del propio Duomo.
+                        </p>
+                        <a href="https://www.anticatrattoriadellapesa.com/" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2 mt-auto">
+                            <span>Visitar Web</span>
+                            <span class="text-lg">↗</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Florence -->
+                <div class="bg-white rounded-3xl shadow-md overflow-hidden border border-stone-100 group flex flex-col">
+                    <div class="h-48 md:h-56 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-[url('assets/img/trattoria-dei-13-gobbi.jpg')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-yellow-500 uppercase tracking-widest block mb-2">Florencia</span>
+                        <h3 class="font-bold text-2xl serif text-stone-800 mb-3">Trattoria 13 Gobbi</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6 flex-grow">
+                            Donde el Renacimiento abraza la gastronomía. Aquí, el risotto se rinde ante la tierra toscana: intenso, perfumado con trufa blanca o setas porcini que capturan la esencia del bosque silvestre en cada bocado.
+                        </p>
+                        <a href="https://www.casatrattoria.com/trattoria-13-gobbi/" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2 mt-auto">
+                            <span>Visitar Web</span>
+                            <span class="text-lg">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rome -->
+                <div class="bg-white rounded-3xl shadow-md overflow-hidden border border-stone-100 group flex flex-col">
+                    <div class="h-48 md:h-56 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-[url('assets/img/risotteria-melotti.jpg')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-yellow-500 uppercase tracking-widest block mb-2">Roma</span>
+                        <h3 class="font-bold text-2xl serif text-stone-800 mb-3">Risotteria Melotti</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6 flex-grow">
+                            Un auténtico templo del arroz a escasos pasos de la Piazza Navona. Esta famosa risottería trae la tradición veronesa al corazón de Roma, cultivando su propio grano para ofrecer platos increíblemente cremosos y 100% sin gluten.
+                        </p>
+                        <a href="https://www.risotteriamelottiroma.it/en/" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2 mt-auto">
+                            <span>Visitar Web</span>
+                            <span class="text-lg">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>		
+		
+        <!-- Section 7: Mi Receta de Autor -->
+        <section id="mireceta" class="app-container space-y-12 text-left">
+            <div class="text-left md:text-center">
+                <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">El Toque Personal</span>
+                <h2 class="text-4xl md:text-6xl font-bold serif mt-2 leading-tight text-stone-800">Mi Receta: Risotto ai Funghi</h2>
+                <p class="text-stone-600 max-w-3xl mx-auto text-lg md:text-xl leading-relaxed mt-4">
+                    Después de estudiar a los maestros y perfeccionar la técnica, esta es mi receta infalible para lograr un risotto cremoso, intenso y con un final espectacular.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_2fr] gap-12 items-start">
+                <!-- Columna Ingredientes (Sticky solo en desktop lg y con paddings optimizados) -->
+                <div class="bg-white p-6 md:p-8 rounded-3xl shadow-lg border border-stone-200 border-t-8 border-yellow-400 lg:sticky lg:top-24">
+                    <h3 class="text-2xl md:text-3xl font-bold text-stone-800 serif mb-4">Ingredientes</h3>
+                    <ul class="space-y-2 text-stone-700 text-lg">
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 4 ajos</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 1 cebolla mediana (200g)</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 360 gr de setas (Funghi)</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 1 vasito de vino blanco</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 330gr de arroz arborio</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 30gr de mantequilla (fría)</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> 60 gr parmesano rallado</li>
+                        <li class="flex items-center gap-3"><span class="text-yellow-500 text-2xl">▪</span> Sal y pimienta negra</li>
+                    </ul>
+                    <div class="mt-5 p-4 bg-stone-100 rounded-xl border-l-4 border-stone-800">
+                        <p class="text-sm font-bold text-stone-800 uppercase tracking-widest mb-1">+ Extra Opcional</p>
+                        <p class="text-stone-600 text-base leading-snug">Dos sobres de tinta negra (para preparar una variante de <em>Risotto Nero</em>).</p>
+                    </div>
+                </div>
+
+                <!-- Columna Pasos a Paso -->
+                <div class="space-y-6">
+                    <h3 class="text-2xl md:text-3xl font-bold text-stone-800 serif mb-8">Cocinando paso a paso</h3>
+                    
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">1</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">En una cazuela, se echa un buen chorro de aceite de oliva virgen.</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">2</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">Se pican 4 ajos y se doran a fuego medio (para que no se quemen).</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">3</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">Cuando están dorados los ajos, echamos la cebolla bien picada, removemos para que se mezcle con el ajo y echamos sal para que 'poche' más rápido.</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">4</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">Una vez pochada la cebolla, echamos las setas troceadas, echamos medio vasito de agua y removemos hasta que vemos que ya no hay agua. Y echamos un vasito de vino blanco. Removemos durante unos minutos para que se vayan cocinando e integrando los sabores de estos ingredientes.</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">5</div>
+                        <div class="pt-1">
+                            <p class="text-stone-700 text-lg md:text-xl leading-relaxed">A continuación, echamos el arroz, removemos bien para que todo se mezcle, echamos sal (no demasiada, ya que el parmesano le añadirá ese toque salado final) y pimienta negra.</p>
+                            <div class="mt-4 p-4 bg-stone-50 rounded-lg border-l-4 border-stone-300">
+                                <p class="text-stone-600 text-base italic"><span class="font-bold text-stone-800 not-italic">Paso extra:</span> Si quieres un risotto negro, es el momento de echar dos sobrecitos de tinta negra. Removemos hasta que esté perfectamente integrada la tinta, arroz negro consolidado.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">6</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">Y empezamos a echar poco a poco el caldo de pollo (1 litro más un vaso de agua para rebajar el sabor intenso del caldo y aumentar un poco el volumen) que tenemos caliente. Vamos echando dos cacillos cada vez, sin dejar de remover ni un solo instante, con lentitud y 'mimo', hasta echarlo todo para completar el tiempo de cocción del arroz (marcado por el fabricante. En mi caso, entre 16-18 minutos. Yo me voy a los 18 minutos). Lo cocinamos a fuego alto, 7/10.</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">7</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">Finalizado el tiempo de cocinado del arroz, retiramos del fuego y añadimos el trozo de mantequilla (tiene que estar frío, de la nevera) y removemos con suavidad, con movimientos envolventes para que se vaya fundiendo la mantequilla y vaya emulsionando nuestro arroz.</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-yellow-400 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-yellow-400 serif shrink-0">8</div>
+                        <p class="text-stone-700 text-lg md:text-xl leading-relaxed pt-1">Echamos el queso parmesano rallado hasta que se integra por completo con el arroz. Vemos una magnífica 'cremosidad' en el acabado.</p>
+                    </div>
+
+                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-stone-100 border-l-8 border-l-stone-800 shadow-md flex gap-6 hover:shadow-md transition-shadow">
+                        <div class="font-bold text-3xl md:text-4xl text-stone-800 serif shrink-0">9</div>
+                        <p class="text-stone-800 text-lg md:text-xl leading-relaxed pt-1 font-medium">Lo dejamos reposar 2 minutos y servimos. Calcula siempre el cocinado para que lo puedas servir a los dos minutos de su finalización. El arroz ha de comerse en el acto. Si queremos disfrutar de todo el esplendor del risotto, ¡no tiene sentido empezar a comerlo pasada media hora!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Aprende de los Maestros -->
+        <section id="maestros" class="app-container text-left md:text-center text-left">
+            <div class="bg-stone-900 text-white rounded-3xl p-8 md:p-16 shadow-2xl overflow-hidden relative text-left">
+                <div class="relative z-10 text-left md:text-center text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 serif text-center text-white">Aprende de los Maestros</h2>
+                    <p class="text-stone-300 text-lg mb-12 max-w-2xl mx-auto leading-relaxed text-center">
+                        Para dominar el risotto, hay que ver cómo se mueve el arroz. Aquí tienes las mejores referencias visuales recomendadas por expertos de renombre mundial.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                        <!-- Maestro 1 -->
+                        <div class="bg-stone-800/40 p-8 rounded-2xl border border-stone-700 hover:border-yellow-500 transition group flex flex-col items-center justify-between text-center min-h-[400px]">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="text-5xl mb-6 grayscale group-hover:grayscale-0 transition duration-300 text-center">📺</div>
+                                <h3 class="font-bold text-xl mb-3 text-white group-hover:text-yellow-400 transition text-center">Miramonti l’Altro</h3>
+                                <p class="text-stone-400 text-sm leading-relaxed mb-6 text-center">Cómo se prepara el risotto de queso más famoso de Italia. La cultura italiana del arroz y los quesos se une en este plato legendario de Philippe Léveillé (2 estrellas Michelin), presente desde 1957.</p>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=iPYRzPqFO_g" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2">
+                                <span>Ver en YouTube</span>
+                                <span class="text-lg">▶</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Maestro 2 -->
+                        <div class="bg-stone-800/40 p-8 rounded-2xl border border-stone-700 hover:border-yellow-500 transition group flex flex-col items-center justify-between text-center min-h-[400px]">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="text-5xl mb-6 grayscale group-hover:grayscale-0 transition duration-300 text-center">🍳</div>
+                                <h3 class="font-bold text-xl mb-3 text-white group-hover:text-yellow-400 transition text-center">GialloZafferano</h3>
+                                <p class="text-stone-400 text-sm leading-relaxed mb-6 text-center">La referencia italiana para recetas caseras auténticas, explicadas de forma sencilla y visualmente perfecta para el día a día.</p>
+                            </div>
+                            <a href="https://www.instagram.com/giallozafferano/" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2">
+                                <span>Ver en Instagram</span>
+                                <span class="text-lg">📸</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Maestro 3 -->
+                        <div class="bg-stone-800/40 p-8 rounded-2xl border border-stone-700 hover:border-yellow-500 transition group flex flex-col items-center justify-between text-center min-h-[400px]">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="text-5xl mb-6 grayscale group-hover:grayscale-0 transition duration-300 text-center">🍄</div>
+                                <h3 class="font-bold text-xl mb-3 text-white group-hover:text-yellow-400 transition text-center">Risotto de Setas y Parmesano</h3>
+                                <p class="text-stone-400 text-sm leading-relaxed mb-6 text-center">En esta ocasión os enseñamos paso a paso como hacer este Risotto De Setas y Queso Parmesano, una receta fácil, con un resultado espectacular, el arroz sale muy cremoso y con un sabor muy intenso.</p>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=Bd47uyuYwwM" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2">
+                                <span>Ver en YouTube</span>
+                                <span class="text-lg">▶</span>
+                            </a>
+                        </div>
+
+                        <!-- Maestro 4 -->
+                        <div class="bg-stone-800/40 p-8 rounded-2xl border border-stone-700 hover:border-yellow-500 transition group flex flex-col items-center justify-between text-center min-h-[400px]">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="text-5xl mb-6 grayscale group-hover:grayscale-0 transition duration-300 text-center">🦑</div>
+                                <h3 class="font-bold text-xl mb-3 text-white group-hover:text-yellow-400 transition text-center">Risotto al nero di seppia</h3>
+                                <p class="text-stone-400 text-sm leading-relaxed mb-6 text-center">El Chef Stefano Barbato te guía paso a paso para conseguir un Risotto al nero di seppia perfecto, dominando los sabores intensos y la textura característica del mar.</p>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=5sRB55aENJU" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2">
+                                <span>Ver en YouTube</span>
+                                <span class="text-lg">▶</span>
+                            </a>
+                        </div>
+
+                        <!-- Maestro 5 -->
+                        <div class="bg-stone-800/40 p-8 rounded-2xl border border-stone-700 hover:border-yellow-500 transition group flex flex-col items-center justify-between text-center min-h-[400px]">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="text-5xl mb-6 grayscale group-hover:grayscale-0 transition duration-300 text-center">🍲</div>
+                                <h3 class="font-bold text-xl mb-3 text-white group-hover:text-yellow-400 transition text-center">Risotto ai Funghi Porcini Secchi</h3>
+                                <p class="text-stone-400 text-sm leading-relaxed mb-6 text-center">Otra magistral receta del Chef Barbato, revelando cómo potenciar al máximo el sabor umami utilizando setas porcini deshidratadas.</p>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=O3eOlBYtFKw" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2">
+                                <span>Ver en YouTube</span>
+                                <span class="text-lg">▶</span>
+                            </a>
+                        </div>
+
+                        <!-- Maestro 6 -->
+                        <div class="bg-stone-800/40 p-8 rounded-2xl border border-stone-700 hover:border-yellow-500 transition group flex flex-col items-center justify-between text-center min-h-[400px]">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="text-5xl mb-6 grayscale group-hover:grayscale-0 transition duration-300 text-center">👑</div>
+                                <h3 class="font-bold text-xl mb-3 text-white group-hover:text-yellow-400 transition text-center">Risotto a la Milanese</h3>
+                                <p class="text-stone-400 text-sm leading-relaxed mb-6 text-center">El Risotto a la Milanese no necesita presentación. Muy pocos ingredientes para un plato histórico que representa a Milán. Su color dorado proviene del azafrán y una irresistible cremosidad.</p>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=yVwIJSsDrKY" target="_blank" rel="noopener noreferrer" class="master-btn w-full py-3 px-6 rounded-full text-white font-bold text-sm flex items-center justify-center gap-2">
+                                <span>Ver en YouTube</span>
+                                <span class="text-lg">▶</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Profesional e Impactante -->
+    <footer class="relative bg-stone-950 text-stone-400 pt-20 pb-10 overflow-hidden text-left">
+        <!-- Fondo difuminado temático -->
+        <div class="absolute inset-0 z-0 bg-[url('assets/img/risotto-ai-funghi.png')] bg-cover bg-center blur-md opacity-20 grayscale scale-110"></div>
+        
+        <div class="app-container relative z-10 text-left">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-stone-800 text-left">
+                <!-- Columna 1: Branding -->
+                <div class="md:col-span-5 space-y-6 text-left">
+                    <div class="flex items-center gap-3 text-left">
+                        <span class="text-4xl text-left">🥘</span>
+                        <span class="serif text-3xl font-bold text-white tracking-tight text-left">RisottoMaster</span>
+                    </div>
+                    <p class="text-lg leading-relaxed max-w-md italic text-left text-stone-300">
+                        "El risotto es el abrazo culinario más reconfortante de Italia. Una danza constante entre el arroz, el caldo y el fuego."
+                    </p>
+                    <div class="flex gap-4 text-left">
+                        <span class="bg-stone-800 p-2 rounded-lg text-white" title="Italia">🇮🇹</span>
+                        <span class="bg-stone-800 p-2 rounded-lg text-white" title="Tradición">🌾</span>
+                        <span class="bg-stone-800 p-2 rounded-lg text-white" title="Ingredientes">🍄</span>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Navegación -->
+                <div class="md:col-span-3 space-y-6 text-left text-white">
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm text-left">Explora</h4>
+                    <ul class="space-y-3 text-left">
+                        <li><a href="#historia" class="footer-link text-left">Historia</a></li>
+                        <li><a href="#ciencia" class="footer-link text-left">El Grano</a></li>
+                        <li><a href="#tecnica" class="footer-link text-left">Técnica</a></li>
+                        <li><a href="#recetas" class="footer-link text-left">Recetario</a></li>
+                        <li><a href="#pasion" class="footer-link text-left">El Viaje</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Autor -->
+                <div class="md:col-span-4 space-y-6 text-left">
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm text-left font-bold text-white">Maestro de Código</h4>
+                    <div class="space-y-4 text-left">
+                        <p class="text-white font-bold text-xl serif text-left">Jesús Enrique Carranza González</p>
+                        <p class="text-sm text-left">Especialista en Frontend e Inteligencia Colectiva. Creando experiencias digitales tan refinadas como un risotto al dente.</p>
+                        <a href="https://www.jcarranza71.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-yellow-500 hover:text-yellow-400 font-bold transition-colors text-left">
+                            <span>www.jcarranza71.com</span>
+                            <span class="text-lg text-left">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Línea final con Copyright Dinámico -->
+            <div class="pt-10 flex flex-col md:flex-row justify-between items-center gap-6 text-xs uppercase tracking-widest text-left">
+                <p class="text-left text-stone-500">&copy; <span id="current-year"></span> JCARRANZA71. Todos los derechos reservados.</p>
+                <div class="flex gap-8 text-left text-stone-500">
+                    <span class="text-left">Hecho con pasión...</span>
+                    <span class="text-left">nada puede salir mal</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- PARALLAX EFFECT ---
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = document.getElementById('parallax-bg');
+            if (parallax) {
+                parallax.style.transform = `translateY(${scrolled * 0.15}px)`;
+            }
+        });
+
+        // --- NAVIGATION TOGGLE LOGIC ---
+        function toggleMenu() {
+            const sideMenu = document.getElementById('side-menu');
+            const overlay = document.getElementById('menu-overlay');
+            const isOpen = sideMenu.classList.contains('open');
+
+            if (isOpen) {
+                sideMenu.classList.remove('open');
+                overlay.style.opacity = '0';
+                setTimeout(() => overlay.classList.add('hidden'), 300);
+                document.body.style.overflow = 'auto';
+            } else {
+                overlay.classList.remove('hidden');
+                setTimeout(() => overlay.style.opacity = '1', 10);
+                sideMenu.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // --- DATA STORE ---
+        const techniqueSteps = [
+            { id: 1, title: "Soffritto", icon: "🧅", desc: "Cebolla picada fina pochada en grasa hasta volverse transparente.", science: "Extracción de aceites esenciales en lípidos para distribuir sabor." },
+            { id: 2, title: "Tostatura", icon: "🔥", desc: "El arroz se tuesta seco hasta que el grano queme al tacto para sellar su capa exterior.", science: "Protección estructural que evita que el grano se deshaga." },
+            { id: 3, title: "Sfumatura", icon: "🍷", desc: "Desglase con vino blanco seco para aportar acidez y complejidad aromática.", science: "Balance necesario frente a las grasas de la mantecatura." },
+            { id: 4, title: "Cottura", icon: "🍲", desc: "Añadir caldo hirviendo cazo a cazo mientras se agita rítmicamente.", science: "Fricción mecánica para desprender amilopectina para crear la crema." },
+            { id: 5, title: "Mantecatura", icon: "🧈", desc: "Emulsión final con mantequilla fría y Parmesano fuera del fuego.", science: "El choque térmico crea la textura sedosa y brillante definitiva." }
+        ];
+
+        const recipes = [
+            { title: "Risotto alla Milanese", category: "classic", time: "25 min", difficulty: "Media", ingredients: ["Azafrán", "Tuétano", "Parmesano"], color: "bg-yellow-400" },
+            { title: "Ai Funghi Porcini", category: "classic", time: "30 min", difficulty: "Media", ingredients: ["Setas", "Ajo", "Perejil"], color: "bg-stone-400" },
+            { title: "Nero di Seppia", category: "classic", time: "35 min", difficulty: "Alta", ingredients: ["Tinta", "Calamar", "Vino"], color: "bg-gray-800" },
+            { title: "Risotto Primavera", category: "veg", time: "20 min", difficulty: "Fácil", ingredients: ["Guisantes", "Espárragos", "Menta"], color: "bg-green-400" },
+            { title: "Pera y Gorgonzola", category: "modern", time: "20 min", difficulty: "Fácil", ingredients: ["Pera", "Nueces", "Queso Azul"], color: "bg-blue-300" },
+            { title: "Remolacha y Cabra", category: "modern", time: "25 min", difficulty: "Media", ingredients: ["Remolacha", "Queso de Cabra", "Nuez"], color: "bg-red-500" }
+        ];
+
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            initTechniqueSection();
+            initRecipeGrid();
+            initCharts();
+            
+            // Actualizar año actual dinámicamente
+            const yearElement = document.getElementById('current-year');
+            if (yearElement) yearElement.textContent = new Date().getFullYear();
+            
+            document.getElementById('menu-overlay').addEventListener('click', toggleMenu);
+        });
+
+        function initTechniqueSection() {
+            const container = document.getElementById('technique-container');
+            container.innerHTML = techniqueSteps.map((step, index) => `
+                <div onclick="showStepDetail(${index})" class="step-card bg-white p-5 rounded-2xl border border-stone-200 cursor-pointer hover:border-yellow-400 flex flex-col items-start md:items-center text-left md:text-center h-full shadow-sm text-left">
+                    <div class="text-3xl mb-3 text-left md:text-center">${step.icon}</div>
+                    <div class="font-bold text-[10px] text-stone-400 uppercase tracking-widest mb-1 text-left md:text-center">Paso ${index + 1}</div>
+                    <div class="font-bold text-stone-800 text-sm md:text-base text-left md:text-center">${step.title}</div>
+                </div>
+            `).join('');
+        }
+
+        function showStepDetail(index) {
+            const step = techniqueSteps[index];
+            const detailPanel = document.getElementById('technique-detail');
+            detailPanel.style.opacity = '0.5';
+            setTimeout(() => {
+                document.getElementById('detail-icon').textContent = step.icon;
+                document.getElementById('detail-title').textContent = step.title;
+                document.getElementById('detail-desc').textContent = step.desc;
+                document.getElementById('detail-science').textContent = step.science;
+                detailPanel.style.opacity = '1';
+            }, 150);
+        }
+
+        let radarChartInstance = null;
+        function initCharts() {
+            const ctxRadar = document.getElementById('riceRadarChart').getContext('2d');
+            radarChartInstance = new Chart(ctxRadar, {
+                type: 'radar',
+                data: {
+                    labels: ['Almidón', 'Firmeza', 'Absorción', 'Cremosidad', 'Precio'],
+                    datasets: [{
+                        label: 'Carnaroli',
+                        data: [85, 95, 90, 85, 90],
+                        backgroundColor: 'rgba(234, 179, 8, 0.2)',
+                        borderColor: 'rgb(234, 179, 8)',
+                        pointBackgroundColor: 'rgb(234, 179, 8)'
+                    }, {
+                        label: 'Arborio',
+                        data: [80, 70, 85, 90, 60],
+                        backgroundColor: 'rgba(138, 154, 91, 0.2)',
+                        borderColor: 'rgb(138, 154, 91)',
+                        pointBackgroundColor: 'rgb(138, 154, 91)'
+                    }]
+                },
+                options: {
+                    maintainAspectRatio: false,
+                    scales: { r: { ticks: { display: false }, grid: { color: '#f3f4f6' } } },
+                    plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } } }
+                }
+            });
+
+            const ctxBar = document.getElementById('ingredientsChart').getContext('2d');
+            new Chart(ctxBar, {
+                type: 'bar',
+                data: {
+                    labels: ['Mant.', 'Vino', 'Cebolla', 'Caldo', 'Arroz', 'Queso'],
+                    datasets: [{
+                        data: [98, 85, 90, 100, 100, 95],
+                        backgroundColor: '#fbbf24',
+                        borderRadius: 8
+                    }]
+                },
+                options: {
+                    maintainAspectRatio: false,
+                    scales: { y: { display: false }, x: { grid: { display: false }, ticks: { font: { size: 10 } } } },
+                    plugins: { legend: { display: false } }
+                }
+            });
+        }
+
+        function highlightRice(type) {
+            if (!radarChartInstance) return;
+            let newData = []; let newColor = '';
+            if (type === 'Carnaroli') { newData = [85, 95, 90, 85, 90]; newColor = 'rgb(234, 179, 8)'; }
+            else if (type === 'Arborio') { newData = [80, 70, 85, 90, 60]; newColor = 'rgb(138, 154, 91)'; }
+            else if (type === 'Vialone') { newData = [75, 80, 95, 95, 75]; newColor = 'rgb(59, 130, 246)'; }
+            radarChartInstance.data.datasets[0].label = type;
+            radarChartInstance.data.datasets[0].data = newData;
+            radarChartInstance.data.datasets[0].borderColor = newColor;
+            radarChartInstance.data.datasets[0].backgroundColor = newColor.replace('rgb', 'rgba').replace(')', ', 0.2)');
+            radarChartInstance.data.datasets[0].pointBackgroundColor = newColor;
+            radarChartInstance.data.datasets[1].hidden = true;
+            radarChartInstance.update();
+        }
+
+        function initRecipeGrid() { renderRecipes(recipes); }
+
+        function filterRecipes(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-stone-800', 'text-white', 'shadow-md');
+                btn.classList.add('bg-white', 'text-stone-600');
+            });
+            event.target.classList.remove('bg-white', 'text-stone-600');
+            event.target.classList.add('bg-stone-800', 'text-white', 'shadow-md');
+
+            const data = (category === 'all') ? recipes : recipes.filter(r => r.category === category);
+            renderRecipes(data);
+        }
+
+        function renderRecipes(data) {
+            const container = document.getElementById('recipe-grid');
+            container.innerHTML = data.map(recipe => `
+                <div class="bg-white rounded-3xl shadow-sm overflow-hidden hover:shadow-xl transition-all border border-stone-100 group text-left">
+                    <div class="h-2 ${recipe.color}"></div>
+                    <div class="p-8 text-left">
+                        <div class="flex justify-between items-start mb-3 text-left">
+                            <h3 class="font-bold text-xl md:text-2xl serif text-stone-800 group-hover:text-yellow-600 transition leading-tight text-left">${recipe.title}</h3>
+                        </div>
+                        <div class="text-[10px] font-bold text-stone-400 border border-stone-200 px-2 py-0.5 rounded-full uppercase inline-block mb-4 tracking-widest text-left">${recipe.difficulty}</div>
+                        <div class="text-sm text-stone-500 mb-6 flex items-center gap-2 font-medium text-left">
+                            <span class="text-left">⏱️ ${recipe.time}</span>
+                            <span class="text-left">•</span>
+                            <span class="text-left">Tradicional</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 text-left">
+                            ${recipe.ingredients.map(ing => `<span class="bg-stone-50 text-stone-500 text-[10px] px-3 py-1 rounded-full border border-stone-100">${ing}</span>`).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+    </script>
+</body>
+
+</html>
